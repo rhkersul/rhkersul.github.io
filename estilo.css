@@ -9,7 +9,7 @@ a{color:inherit}
 .lojas{border-bottom:1px solid var(--linha)}
 .lojas-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:4px;overflow-x:auto;padding:0 8px;scrollbar-width:none}
 .lojas-in::-webkit-scrollbar{display:none}
-.lojas a{display:block;padding:8px 8px 5px;text-decoration:none;font-size:18px;color:var(--c);border-bottom:3px solid transparent;white-space:nowrap}
+.lojas a{display:block;padding:8px 8px 5px;text-decoration:none;font-size:18px;color:var(--tinta);border-bottom:3px solid transparent;white-space:nowrap}
 .lojas a:hover,.lojas a:focus-visible{border-bottom-color:var(--c)}
 .lojas a[aria-current]{border-bottom-color:var(--c);background:#f1eee5}
 .loja-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:24px;padding:14px 16px}
